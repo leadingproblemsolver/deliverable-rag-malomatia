@@ -1,0 +1,22 @@
+[
+  {
+    "query": "What are the deliverable objectives and acceptance criteria for Session 3?",
+    "retrieval_latency_s": 0.001264333724975586,
+    "rerank_latency_s": 0.03182816505432129,
+    "llm_baseline_latency_s": 0.0,
+    "llm_rag_latency_s": 0.0,
+    "provenance_coverage": 0.25,
+    "baseline_answer": "[LOCAL-LLM-PLACEHOLDER] Set OPENAI_API_KEY or integrate a local LLM.",
+    "rag_answer": "[LOCAL-LLM-PLACEHOLDER] Set OPENAI_API_KEY or integrate a local LLM."
+  },
+  {
+    "query": "How should re-ranking and truncation be implemented in production RAG?",
+    "retrieval_latency_s": 0.00011658668518066406,
+    "rerank_latency_s": 0.02022576332092285,
+    "llm_baseline_latency_s": 0.0,
+    "llm_rag_latency_s": 0.0,
+    "provenance_coverage": 0.25,
+    "baseline_answer": "[LOCAL-LLM-PLACEHOLDER] Set OPENAI_API_KEY or integrate a local LLM.",
+    "rag_answer": "[LOCAL-LLM-PLACEHOLDER] Set OPENAI_API_KEY or integrate a local LLM."
+  }
+]

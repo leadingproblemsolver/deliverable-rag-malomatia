@@ -1,0 +1,9 @@
+faiss-cpu
+sentence-transformers
+transformers
+torch
+openai
+python-dotenv
+uvicorn
+fastapi
+ariadne
